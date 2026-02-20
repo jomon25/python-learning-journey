@@ -1,2 +1,2 @@
-# python-learning-journey
-Daily Python practice from basics to advanced with explanations
+# python-foundations
+Python from basics to OOP with daily practice and explanations (Phase 1)
